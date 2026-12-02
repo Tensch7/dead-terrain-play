@@ -2,4 +2,4 @@
 
 Play in the browser: https://tensch7.github.io/dead-terrain-play/
 
-Singleplayer only. Build 4cbe2a4.
+Singleplayer only. Build 1497342.
